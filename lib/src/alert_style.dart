@@ -90,12 +90,10 @@ class AlertStyle {
     this.backgroundColor,
     this.overlayColor = Colors.black87,
     this.titleStyle = const TextStyle(
-        color: Colors.black,
         fontWeight: FontWeight.w500,
         fontStyle: FontStyle.normal),
     this.titleTextAlign = TextAlign.center,
     this.descStyle = const TextStyle(
-        color: Colors.black,
         fontWeight: FontWeight.w400,
         fontStyle: FontStyle.normal),
     this.descTextAlign = TextAlign.center,

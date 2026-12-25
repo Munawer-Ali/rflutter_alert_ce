@@ -33,6 +33,10 @@ class Alert {
   final Widget? closeIcon;
   final bool onWillPopActive;
   final bool useRootNavigator;
+
+  /// Settings for the dialog route, e.g. a name for analytics or navigation
+  /// observers.
+  final RouteSettings? routeSettings;
   final AlertAnimation? alertAnimation;
 
   /// Alert constructor
@@ -54,6 +58,7 @@ class Alert {
     this.onWillPopActive = false,
     this.alertAnimation,
     this.useRootNavigator = true,
+    this.routeSettings,
   });
 
   /// Displays defined alert window
@@ -69,6 +74,7 @@ class Alert {
             MaterialLocalizations.of(context).modalBarrierDismissLabel,
         barrierColor: style.overlayColor,
         useRootNavigator: useRootNavigator,
+        routeSettings: routeSettings,
         transitionDuration: style.animationDuration,
         transitionBuilder: (
           BuildContext context,
@@ -96,8 +102,7 @@ class Alert {
         child: SingleChildScrollView(
           child: AlertDialog(
               key: id == null ? null : Key(id!),
-              backgroundColor: style.backgroundColor ??
-                  Theme.of(context).dialogBackgroundColor,
+              backgroundColor: style.backgroundColor,
               shape: style.alertBorder ?? _defaultShape(),
               insetPadding: style.alertPadding,
               elevation: style.alertElevation,
@@ -162,7 +167,7 @@ class Alert {
       ),
     );
     return onWillPopActive
-        ? WillPopScope(onWillPop: () async => false, child: _child)
+        ? PopScope(canPop: false, child: _child)
         : _child;
   }
 
