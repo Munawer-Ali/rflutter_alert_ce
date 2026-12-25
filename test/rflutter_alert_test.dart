@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:rflutter_alert/rflutter_alert.dart';
+import 'package:rflutter_alert_ce/rflutter_alert.dart';
 
 Widget _app({ThemeData? theme, required void Function(BuildContext) onTap}) =>
     MaterialApp(

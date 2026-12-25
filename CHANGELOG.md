@@ -1,3 +1,13 @@
+## [2.1.0]
+
+First release as `rflutter_alert_ce`, a maintained fork of `rflutter_alert` 2.0.7.
+
+- Default title/description text follows the theme (dark mode).
+- `PopScope` instead of `WillPopScope`.
+- `routeSettings` parameter.
+- Default background follows the dialog theme.
+- Requires Dart 3.4 / Flutter 3.22.
+
 ## [2.0.7] - 24 May, 2023
 * Fix for Default Constraint.
 

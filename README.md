@@ -1,8 +1,19 @@
-# RFlutter Alert
+# rflutter_alert_ce
+
+[![pub package](https://img.shields.io/pub/v/rflutter_alert_ce.svg)](https://pub.dev/packages/rflutter_alert_ce)
+
+A maintained fork of [rflutter_alert](https://pub.dev/packages/rflutter_alert) by Ratel, which has not been released since 2023. Same API.
+
+**Switching from rflutter_alert:** change the dependency to `rflutter_alert_ce: ^2.1.0` and imports to `package:rflutter_alert_ce/rflutter_alert.dart`.
+
+**What's fixed in this fork**
+- Dark mode: title and description are readable on dark dialogs
+- `PopScope` instead of the deprecated `WillPopScope`, so Android predictive back works
+- `routeSettings` for named routes / analytics
+- No deprecation warnings, widget tests
 
 RFlutter Alert is super customizable and easy-to-use alert/popup dialogs for Flutter. You may create reusable alert styles or add buttons as much as you want with ease.
 
-[![Version](https://img.shields.io/badge/version-2.0.7-blue.svg)](https://pub.dartlang.org/packages/rflutter_alert)
 
 
 
@@ -223,3 +234,15 @@ See CHANGELOG for all breaking (and non-breaking) changes.
 <hr/>
 Made with ❤ by <a href="https://ratel.com.tr">Ratel</a>
 </p>
+
+
+## FAQ
+
+**Is rflutter_alert still maintained?**
+The original package has not had a release since 2023. `rflutter_alert_ce` is a maintained fork with the same API.
+
+**rflutter_alert text not visible in dark mode?**
+`rflutter_alert` hardcoded black text. `rflutter_alert_ce` uses the theme's text color unless you set `titleStyle` / `descStyle`.
+
+**Where do I report bugs?**
+On the [issue tracker](https://github.com/Munawer-Ali/rflutter_alert_ce/issues).

@@ -228,7 +228,7 @@ class Alert {
                           image: DecorationImage(
                             image: AssetImage(
                               '$kImagePath/close.png',
-                              package: 'rflutter_alert',
+                              package: 'rflutter_alert_ce',
                             ),
                           ),
                         ),
@@ -296,25 +296,25 @@ class Alert {
       case AlertType.success:
         response = Image.asset(
           '$kImagePath/icon_success.png',
-          package: 'rflutter_alert',
+          package: 'rflutter_alert_ce',
         );
         break;
       case AlertType.error:
         response = Image.asset(
           '$kImagePath/icon_error.png',
-          package: 'rflutter_alert',
+          package: 'rflutter_alert_ce',
         );
         break;
       case AlertType.info:
         response = Image.asset(
           '$kImagePath/icon_info.png',
-          package: 'rflutter_alert',
+          package: 'rflutter_alert_ce',
         );
         break;
       case AlertType.warning:
         response = Image.asset(
           '$kImagePath/icon_warning.png',
-          package: 'rflutter_alert',
+          package: 'rflutter_alert_ce',
         );
         break;
       case AlertType.none:

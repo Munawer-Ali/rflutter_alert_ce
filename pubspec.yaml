@@ -1,7 +1,14 @@
-name: rflutter_alert
-description: RFlutter Alert is super customizable and easy-to-use alert / popup dialogs for Flutter. You may create reusable alert styles or add buttons as much as you want with ease.
-version: 2.0.7
-homepage: https://github.com/RatelHub/rflutter_alert
+name: rflutter_alert_ce
+description: >-
+  Maintained fork of rflutter_alert. Customizable alert and popup dialogs for Flutter with reusable styles, buttons, dark mode and Android predictive back.
+version: 2.1.0
+repository: https://github.com/Munawer-Ali/rflutter_alert_ce
+issue_tracker: https://github.com/Munawer-Ali/rflutter_alert_ce/issues
+topics:
+  - dialog
+  - alert
+  - popup
+  - widget
 
 environment:
   sdk: ^3.4.0
