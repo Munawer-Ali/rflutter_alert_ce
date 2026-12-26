@@ -207,12 +207,13 @@ class Alert {
         style: textStyle,
         textAlign: textAlign,
       );
-    } else
+    } else {
       return Text(
         text ?? "",
         style: textStyle,
         textAlign: textAlign,
       );
+    }
   }
 
   /// Returns the close button on the top right
