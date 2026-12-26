@@ -166,9 +166,7 @@ class Alert {
         ),
       ),
     );
-    return onWillPopActive
-        ? PopScope(canPop: false, child: _child)
-        : _child;
+    return onWillPopActive ? PopScope(canPop: false, child: _child) : _child;
   }
 
   /// Returns Text Widget or Selectable Text Widget with Padding
