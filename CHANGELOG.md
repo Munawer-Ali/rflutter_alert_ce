@@ -5,6 +5,7 @@ First release as `rflutter_alert_ce`, a maintained fork of `rflutter_alert` 2.0.
 - Default title/description text follows the theme (dark mode).
 - `PopScope` instead of `WillPopScope`.
 - `routeSettings` parameter.
+- `showResult<T>()` and `dismiss(result)` to find out which button was tapped (#142).
 - Default background follows the dialog theme.
 - Requires Dart 3.4 / Flutter 3.22.
 

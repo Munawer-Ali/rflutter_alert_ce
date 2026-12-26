@@ -62,8 +62,20 @@ class Alert {
   });
 
   /// Displays defined alert window
-  Future<bool?> show() async {
-    return await showGeneralDialog(
+  Future<bool?> show() => showResult<bool>();
+
+  /// Displays the alert and completes with the value passed to [dismiss]
+  /// (or to `Navigator.pop`), for example to know which button was tapped:
+  ///
+  /// ```dart
+  /// final alert = Alert(context: context, title: 'Upload failed');
+  /// final choice = await alert.showResult<String>();
+  /// // in a button: onPressed: () => alert.dismiss('retry')
+  /// ```
+  ///
+  /// Completes with null when the alert is closed without a value.
+  Future<T?> showResult<T>() async {
+    return await showGeneralDialog<T>(
         context: context,
         pageBuilder: (BuildContext buildContext, Animation<double> animation,
             Animation<double> secondaryAnimation) {
@@ -88,9 +100,10 @@ class Alert {
                     context, animation, secondaryAnimation, child));
   }
 
-  /// Dismisses the alert dialog.
-  Future<void> dismiss() async {
-    Navigator.of(context, rootNavigator: useRootNavigator).pop();
+  /// Dismisses the alert dialog. The optional [result] is returned by
+  /// [showResult].
+  Future<void> dismiss([Object? result]) async {
+    Navigator.of(context, rootNavigator: useRootNavigator).pop(result);
   }
 
   /// Alert dialog content widget

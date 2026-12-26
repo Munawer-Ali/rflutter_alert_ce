@@ -10,6 +10,7 @@ A maintained fork of [rflutter_alert](https://pub.dev/packages/rflutter_alert) b
 - Dark mode: title and description are readable on dark dialogs
 - `PopScope` instead of the deprecated `WillPopScope`, so Android predictive back works
 - `routeSettings` for named routes / analytics
+- `showResult<T>()` + `dismiss(value)`: know which button the user tapped (#142)
 - No deprecation warnings, widget tests
 
 RFlutter Alert is super customizable and easy-to-use alert/popup dialogs for Flutter. You may create reusable alert styles or add buttons as much as you want with ease.
@@ -243,6 +244,9 @@ The original package has not had a release since 2023. `rflutter_alert_ce` is a 
 
 **rflutter_alert text not visible in dark mode?**
 `rflutter_alert` hardcoded black text. `rflutter_alert_ce` uses the theme's text color unless you set `titleStyle` / `descStyle`.
+
+**How do I know which button was tapped in an rflutter_alert dialog?**
+Call `alert.dismiss('retry')` (any value) in the button's `onPressed` and show the alert with `final choice = await alert.showResult<String>();`.
 
 **Where do I report bugs?**
 On the [issue tracker](https://github.com/Munawer-Ali/rflutter_alert_ce/issues).

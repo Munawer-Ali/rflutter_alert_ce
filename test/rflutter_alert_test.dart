@@ -34,7 +34,8 @@ void main() {
     ));
     await tester.tap(find.text('open'));
     await tester.pumpAndSettle();
-    final style = DefaultTextStyle.of(tester.element(find.text('Dark'))).style
+    final style = DefaultTextStyle.of(tester.element(find.text('Dark')))
+        .style
         .merge(tester.widget<Text>(find.text('Dark')).style);
     expect(style.color, isNot(Colors.black));
   });
@@ -64,5 +65,32 @@ void main() {
     await navigator.maybePop();
     await tester.pumpAndSettle();
     expect(find.text('Stay'), findsOneWidget);
+  });
+
+  testWidgets('showResult returns the value passed to dismiss', (tester) async {
+    String? result;
+    await tester.pumpWidget(_app(onTap: (context) {
+      late Alert alert;
+      alert = Alert(
+        context: context,
+        title: 'Upload failed',
+        buttons: [
+          DialogButton(
+            onPressed: () => alert.dismiss('retry'),
+            child: const Text('Try again'),
+          ),
+          DialogButton(
+            onPressed: () => alert.dismiss('ignore'),
+            child: const Text('Ignore'),
+          ),
+        ],
+      );
+      alert.showResult<String>().then((v) => result = v);
+    }));
+    await tester.tap(find.text('open'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Ignore'));
+    await tester.pumpAndSettle();
+    expect(result, 'ignore');
   });
 }
