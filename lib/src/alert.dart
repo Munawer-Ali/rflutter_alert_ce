@@ -340,7 +340,8 @@ class Alert {
   }
 
   /// Shows alert with selected animation
-  _showAnimation(animation, secondaryAnimation, child) {
+  Widget _showAnimation(Animation<double> animation,
+      Animation<double> secondaryAnimation, Widget child) {
     switch (style.animationType) {
       case AnimationType.fromRight:
         return AnimationTransition.fromRight(
