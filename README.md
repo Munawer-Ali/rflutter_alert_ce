@@ -4,7 +4,7 @@
 
 A maintained fork of [rflutter_alert](https://pub.dev/packages/rflutter_alert) by Ratel, which has not been released since 2023. Same API.
 
-**Switching from rflutter_alert:** change the dependency to `rflutter_alert_ce: ^2.1.2` and imports to `package:rflutter_alert_ce/rflutter_alert.dart`.
+**Switching from rflutter_alert:** change the dependency to `rflutter_alert_ce: ^2.1.3` and imports to `package:rflutter_alert_ce/rflutter_alert.dart`.
 
 **What's fixed in this fork**
 - Dark mode: title and description are readable on dark dialogs
@@ -31,6 +31,8 @@ RFlutter Alert is super customizable and easy-to-use alert/popup dialogs for Flu
 <img src="https://github.com/ozibrahim/files/raw/master/rflutter_alert_icon_V1.0.2.png"  width="200">
 <img src="https://github.com/ozibrahim/files/raw/master/rflutter_alert_style_V1.0.2.png"  width="200">
 </p>
+
+<img src="https://raw.githubusercontent.com/Munawer-Ali/rflutter_alert_ce/main/screenshots/rflutter_alert.png" width="360" alt="Success Alert with two DialogButtons" />
 
 ## Features
 

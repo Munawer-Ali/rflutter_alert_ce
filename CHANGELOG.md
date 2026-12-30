@@ -1,3 +1,7 @@
+## [2.1.3]
+
+* Screenshot on pub.dev and in the README, topics for pub.dev search.
+
 ## [2.1.2]
 
 * `AnimationTransition` methods declare their `Widget` return type.
