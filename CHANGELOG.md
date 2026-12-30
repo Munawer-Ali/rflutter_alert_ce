@@ -1,3 +1,7 @@
+## [2.1.2]
+
+* `AnimationTransition` methods declare their `Widget` return type.
+
 ## [2.1.1]
 
 * Imports `package:flutter/widgets.dart` wherever Material isn't needed, so the package analyzes cleanly on Flutter 3.47+ (Material moving to `material_ui`) and still supports older Flutter versions.

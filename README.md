@@ -4,7 +4,7 @@
 
 A maintained fork of [rflutter_alert](https://pub.dev/packages/rflutter_alert) by Ratel, which has not been released since 2023. Same API.
 
-**Switching from rflutter_alert:** change the dependency to `rflutter_alert_ce: ^2.1.0` and imports to `package:rflutter_alert_ce/rflutter_alert.dart`.
+**Switching from rflutter_alert:** change the dependency to `rflutter_alert_ce: ^2.1.2` and imports to `package:rflutter_alert_ce/rflutter_alert.dart`.
 
 **What's fixed in this fork**
 - Dark mode: title and description are readable on dark dialogs
