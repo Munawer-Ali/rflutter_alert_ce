@@ -1,3 +1,7 @@
+## [2.1.1]
+
+* Imports `package:flutter/widgets.dart` wherever Material isn't needed, so the package analyzes cleanly on Flutter 3.47+ (Material moving to `material_ui`) and still supports older Flutter versions.
+
 ## [2.1.0]
 
 First release as `rflutter_alert_ce`, a maintained fork of `rflutter_alert` 2.0.7.

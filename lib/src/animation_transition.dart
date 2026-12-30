@@ -6,7 +6,7 @@
  * Copyright (c) 2018 Ratel, LLC. All rights reserved.
  * See LICENSE for distribution and usage details.
  */
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Predefined functions for transition animations
 ///

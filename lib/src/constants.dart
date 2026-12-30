@@ -7,7 +7,7 @@
  * See LICENSE for distribution and usage details.
  */
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Alert types
 enum AlertType { error, success, info, warning, none }

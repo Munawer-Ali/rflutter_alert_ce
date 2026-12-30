@@ -6,6 +6,7 @@
  * Copyright (c) 2018 Ratel, LLC. All rights reserved.
  * See LICENSE for distribution and usage details.
  */
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 import 'constants.dart';

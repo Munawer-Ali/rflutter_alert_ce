@@ -1,7 +1,7 @@
 name: rflutter_alert_ce
 description: >-
   Maintained fork of rflutter_alert. Customizable alert and popup dialogs for Flutter with reusable styles, buttons, dark mode and Android predictive back.
-version: 2.1.0
+version: 2.1.1
 repository: https://github.com/Munawer-Ali/rflutter_alert_ce
 issue_tracker: https://github.com/Munawer-Ali/rflutter_alert_ce/issues
 topics:
